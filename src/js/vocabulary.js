@@ -7,6 +7,15 @@ if(menuButton !== null && menuPanel !== null) {
     });
 }
 
+const searchButton = document.querySelector('button.expand-search');
+const searchPanel = document.querySelector('.search-panel');
+
+if(searchButton !== null && searchPanel !== null) {
+    searchButton.addEventListener('click', (event) => {
+        searchPanel.classList.toggle('expand');
+    });
+}
+
 const menusWithChildren = document.querySelectorAll('main > aside.sidebar nav > ul > li:has(ul) > a');
 
 menusWithChildren.forEach((menu) => {
