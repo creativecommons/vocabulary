@@ -6159,7 +6159,8 @@ table.tablepress a {
     }
 
     body > header .primary-menu.expand ul {
-        display: block;
+        display: flex;
+        flex-direction: column;
         width: 100%;
         margin: 0;
         padding: 0;
@@ -6204,6 +6205,34 @@ table.tablepress a {
         width: 100%;
         box-sizing: border-box;
         text-align: center;
+        background: white;
+    }
+
+    body > header .primary-menu.expand ul > li.search {
+        order: 10;
+    }
+
+    body > header .masthead .primary-menu ul li.search button.expand-search {
+        display: none;
+
+        width: 100%;
+        padding: 1em 1.4em;
+
+        color: black;
+        border: 4px solid black;
+        border-radius: 100px; 
+    }
+
+    body > header .masthead .primary-menu ul li.search button.expand-search:before {
+        margin-top: 0;
+    }
+
+    body > header .masthead div.search-panel {
+        display: block;
+    }
+
+    body > header .masthead div.search-panel form button {
+        width: 20%;
     }
 
     body > header .primary-menu.expand ul li {
