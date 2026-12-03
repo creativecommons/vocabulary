@@ -1976,6 +1976,11 @@ body > header .masthead .primary-menu ul li.search button.expand-search {
     background: none;
 }
 
+
+body > header .masthead .primary-menu ul li.search button.expand-search:hover:before {
+    background-color: #2E1FB8;
+}
+
 body > header .masthead .primary-menu ul li.search button.expand-search:before {
     margin-top: 2.2em;
 
@@ -1984,9 +1989,6 @@ body > header .masthead .primary-menu ul li.search button.expand-search:before {
 body > header .masthead .primary-menu li:hover > button.expand-search:before {
     transform: none;
 }
-
-
-
 
 body > header .masthead div.search-panel {
     display: none;
