@@ -5,7 +5,7 @@ These static HTML templates are meant to be a model starting point for anyone se
 
 ## Setup
 
-1. Download the vocabulary repository
+1. Download the `vocabulary` repository in full
 2. Move the `/specimen/contexts/chapter-website` contents to your project's root
 3. Move the `/src` folder to your project's root and rename it `vocabulary`
 4. Adjust any urls to `JS`, `SVG`, or `CSS` within the `chapter-style.css`, `default-page.html`, or `home-index.html` files as needed so that they load the correct files.
@@ -14,7 +14,7 @@ These static HTML templates are meant to be a model starting point for anyone se
 
 ## Further Customization
 
-Since these templates include the full [Vocabulary]() library, any component available within Vocabulary itself should be possible to setup within your project. Please refer to the [Vocabulary docs]() for more information about what components exist, and what contexts they are expected to load within.
+Since these templates include the full [Vocabulary](https://github.com/creativecommons/vocabulary) library, any component available within Vocabulary itself should be possible to setup within your project. Please refer to the [Vocabulary docs](https://vocabulary-docs.netlify.app/) for more information about what components exist, and what contexts they are expected to load within.
 
 ## Updating your project
 
@@ -28,4 +28,4 @@ JS changes to Vocabulary will occur within the `/src/js/vocabulary.js` file, you
 
 ## HTML Updates
 
-HTML updates occur contextually within various specimens and are documented within the Vocabulary docs. Changes will be need to be made manually where relevant within your project within affected areas, regions, or components.
+HTML updates occur contextually within various specimens and are documented within the Vocabulary docs. Changes will need to be made manually where relevant in your project within affected areas, regions, or components.
