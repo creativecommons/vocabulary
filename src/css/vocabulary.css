@@ -1737,6 +1737,10 @@ body > header .masthead h1:has(a:hover):before {
     /* filter: saturate(100%); */
 }
 
+body > header .masthead h1:has( a.product.chapter ):before {
+    display: none; 
+}
+
 
 /* allows the child identity-logo element to have a focus state */
 body > header .identity-logo-wrapper {
