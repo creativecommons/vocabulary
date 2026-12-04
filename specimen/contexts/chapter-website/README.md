@@ -2,6 +2,8 @@
 
 These static HTML templates are meant to be a model starting point for anyone seeking to build their own Chapter website. These files can be used to make a static `.html` website hosted on a service, or something more dynamic like a WordPress theme.
 
+A preview of the templates can be viewed live [within the Vocabulary Docs](https://vocabulary-docs.netlify.app/specimen/contexts/chapter-website/).
+
 
 ## Setup
 
@@ -20,7 +22,7 @@ Since these templates include the full [Vocabulary](https://github.com/creativec
 
 ### CSS Updates
 
-CSS changes to Vocabulary will occur within the `/src/css/vocabulary.css` file, you should be able to sync this with your project's local file to get any new stylistic changes or fixes that have been added to newer versions of Vocabulary
+CSS changes to Vocabulary will occur within the `/src/css/vocabulary.css` and `/src/css/library-vars.css` files, you should be able to sync these with your project's local files to get any new stylistic changes or fixes that have been added to newer versions of Vocabulary
 
 ## JS Updates
 
@@ -29,3 +31,7 @@ JS changes to Vocabulary will occur within the `/src/js/vocabulary.js` file, you
 ## HTML Updates
 
 HTML updates occur contextually within various specimens and are documented within the Vocabulary docs. Changes will need to be made manually where relevant in your project within affected areas, regions, or components.
+
+## Asset Updates
+
+Vocabulary also includes several core assets, mostly fonts and svgs, you should be able to sync these files with your project's local files to get any new asset changes or fixes that have been added to newer versions of Vocabulary
